@@ -13,7 +13,8 @@ export default defineConfig({
     // Bind to all interfaces so the dev server is reachable over Tailscale.
     host: true,
     port: 5199,
-    // Allow the Tailscale MagicDNS hostname through Vite's host check.
-    allowedHosts: ['acfs-dev.tail063234.ts.net', '.ts.net'],
+    // Allow this tailnet's MagicDNS hosts (any *.ts.net). IP-literal access is
+    // always permitted by Vite, so viewing via the Tailscale IP works too.
+    allowedHosts: ['.ts.net'],
   },
 })
