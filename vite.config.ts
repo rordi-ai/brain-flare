@@ -17,4 +17,11 @@ export default defineConfig({
     // always permitted by Vite, so viewing via the Tailscale IP works too.
     allowedHosts: ['.ts.net'],
   },
+  preview: {
+    // Used by the managed container deploy (`vite preview`). The public
+    // Cloudflare hostname isn't known ahead of time, so allow any host here.
+    host: true,
+    port: 8080,
+    allowedHosts: true,
+  },
 })
