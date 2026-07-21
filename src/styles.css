@@ -1,0 +1,10 @@
+/* App-level styles. Astryx pre-built CSS is imported in main.tsx.
+   Keep this file for app-specific overrides only — component styling should
+   come from Astryx primitives and theme tokens, not ad-hoc CSS here. */
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+}
